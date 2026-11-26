@@ -1,0 +1,8 @@
+{
+  "name": "Remix VIRA SCANNER 3D",
+  "description": "Arquiteto Inteligente de Aplicativos — Pesquisa empresarial independente via Google Maps e geração de arquitetura de aplicativo comercial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
